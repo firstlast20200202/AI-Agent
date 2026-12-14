@@ -2,6 +2,7 @@ Types of AI agents:
 Simple reflex agent: reacts directly to current input
 Model-based reflex agent: uses momery to handle complex situations
 Goal-based agent: acts based on desired outcomes or objectives
-Utility-based agent: chooses actions to maximize satisfaction or performance
+Utility-based agent: chooses actions to maximize satisfaction or performance, enhancing goal-based 
+behaviours by evaluating the desirability or usefulness of desired outcomes
 Learning agent: improves behaviour over time through experience
 Autonomous agent: all of above
