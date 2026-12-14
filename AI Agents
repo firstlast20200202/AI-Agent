@@ -6,3 +6,8 @@ Utility-based agent: chooses actions to maximize satisfaction or performance, en
 behaviours by evaluating the desirability or usefulness of desired outcomes
 Learning agent: improves behaviour over time through experience
 Autonomous agent: all of above
+
+difference of agentic agent and AI agent:
+AI agent: a single, specialized software worker designed to execute a specific task
+agentic agent: an autonomous, goal-driven system that plans, adapts, and often orchestrates 
+multiple agents and tools to achieve a complex end-to-end objective
