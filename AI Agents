@@ -17,6 +17,6 @@ AWS    MS Azure    Google cloud
 
 Agent frameworks:
 OpenAI Agents SDK    LangChain    CrewAI    AutoGen(MS)
-
+Copilot uses the Microsoft Agent Framework (the unified successor that merged AutoGen and Semantic Kernel)
 
 
