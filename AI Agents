@@ -11,3 +11,6 @@ difference of agentic agent and AI agent:
 AI agent: a single, specialized software worker designed to execute a specific task
 agentic agent: an autonomous, goal-driven system that plans, adapts, and often orchestrates 
 multiple agents and tools to achieve a complex end-to-end objective
+
+Vector database providers:
+AWS    MS Azure    Google Cloud
