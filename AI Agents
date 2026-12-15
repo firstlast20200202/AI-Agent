@@ -24,3 +24,5 @@ Perception Layer: involves sensors, data collection, NLP, and computer vision
 Cognitive Layer: utilizes machine learning models and decision-making frameworks
 Action Layer: consists of execution mechanisms and feedback loops
 Communication Layer: focuses on interfacing with humans and systems with multimodal capabilities
+
+FastAPI:
