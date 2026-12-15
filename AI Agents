@@ -13,4 +13,10 @@ agentic agent: an autonomous, goal-driven system that plans, adapts, and often o
 multiple agents and tools to achieve a complex end-to-end objective
 
 Vector database providers:
-AWS    MS Azure    Google Cloud
+AWS    MS Azure    Google cloud
+
+Agent frameworks:
+OpenAI Agents SDK    LangChain    CrewAI    AutoGen(MS)
+
+
+
