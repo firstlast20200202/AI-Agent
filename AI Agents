@@ -33,7 +33,7 @@ FastAPI:
 Building AI agents: refer to repo AI-Agents-Development-Demo
 1. Setting up development environment:
 a. Download and install Anaconda
-b. Launch jupyter book in Anaconda Navigator page, it'll open a jupyter book webpage with url like http://localhost:8888/
+b. Launch jupyter book in Anaconda Navigator page, it'll open a jupyter book webpage with url like http://localhost:8888/tree?
 c. Create a folder and a file in jupyter book
 d. Create an openAI API key
 e. Input contents below in the jupyter file:
