@@ -33,7 +33,7 @@ FastAPI:
 Building AI agents:
 1. Setting up development environment:
 a. download and install Anaconda
-b. launch jupyter book in Anaconda Navigator page
+b. launch jupyter book in Anaconda Navigator page, it'll open a jupyter book webpage with url like http://localhost:8888/
 
 
 
