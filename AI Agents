@@ -39,6 +39,8 @@ d. Create an openAI API key
 e. Input contents below in the jupyter file:
 with open(".env", "w") as f:
   f.write("OPENAI_API_KEY=<OPENAI_API_KEY>")
-
+f. Create another file in jupyter book and input contents below:
+from dotenv import load_dotenv
+load_dotenv()
 
 
