@@ -30,7 +30,7 @@ Communication Layer: focuses on interfacing with humans and systems with multimo
 
 FastAPI:
 
-Building AI agents:
+Building AI agents: refer to repo AI-Agents-Development-Demo
 1. Setting up development environment:
 a. Download and install Anaconda
 b. Launch jupyter book in Anaconda Navigator page, it'll open a jupyter book webpage with url like http://localhost:8888/
