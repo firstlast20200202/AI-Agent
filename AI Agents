@@ -79,3 +79,6 @@ error: remote origin already exists.
 to solve the problem, change the scripts to:
 !git remote set-url origin https://<github-username>:<github-personal-token>@github.com/<github-username>/<project/repo-name>.git
 !git push -u origin main
+it should output:
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
