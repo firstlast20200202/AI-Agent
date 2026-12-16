@@ -43,4 +43,19 @@ f. Create another file in jupyter book and input contents below:
 from dotenv import load_dotenv
 load_dotenv()
 
+print(1)
 
+1+1
+
+print("Hello World")
+
+#github to not commit certain files
+!echo ".env" >> .gitignore
+!echo "__pycache__/" >> .gitignore
+!echo "createENV.ipynb" >> .gitignore
+
+!git config --global user.email "<the email used to create github repo>"
+!git add .
+!git commit -m "blabla"
+
+!git remote add origin 
