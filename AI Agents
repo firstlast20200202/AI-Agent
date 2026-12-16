@@ -29,3 +29,7 @@ Action Layer: consists of execution mechanisms and feedback loops
 Communication Layer: focuses on interfacing with humans and systems with multimodal capabilities
 
 FastAPI:
+
+Building AI agents:
+1. Setting up development environment:
+a. download and install Anaconda
