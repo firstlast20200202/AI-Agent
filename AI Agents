@@ -83,3 +83,6 @@ branch 'main' set up to track 'origin/main'.
 Everything up-to-date
 
 PS: also need to create a github personal token to enable code pushing.
+
+OpenAI Agents SDK:
+https://openai.github.io/openai-agents-python/agents/
