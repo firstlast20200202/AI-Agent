@@ -82,3 +82,5 @@ to solve the problem, change the scripts to:
 it should output:
 branch 'main' set up to track 'origin/main'.
 Everything up-to-date
+
+PS: also need to create a github personal token to enable code pushing.
