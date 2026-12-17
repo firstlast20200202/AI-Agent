@@ -30,7 +30,7 @@ Communication Layer: focuses on interfacing with humans and systems with multimo
 
 
 Building AI agents: refer to repo AI-Agents-Development-Demo
-1. Setting up development environment:
+Section1: Setting up development environment
 a. Download and install Anaconda
 b. Launch jupyter book in Anaconda Navigator page, it'll open a jupyter book webpage with url like http://localhost:8888/tree?
 c. Create a folder and a file in jupyter book
@@ -84,5 +84,6 @@ Everything up-to-date
 
 PS: also need to create a github personal token to enable code pushing.
 
+Section 2: building a simple ChatBot
 OpenAI Agents SDK:
 https://openai.github.io/openai-agents-python/agents/
