@@ -69,14 +69,14 @@ Compressing objects: 100% (9/9), done.
 Writing objects: 100% (12/12), 2.19 KiB | 2.19 MiB/s, done.
 Total 12 (delta 1), reused 0 (delta 0), pack-reused 0
 remote: Resolving deltas: 100% (1/1), done.
-To https://github.com/<github-username>/<project/repo-name>.git
+To https://github.com/<github-username>/<project-name>.git
  * [new branch]      main -> main
 branch 'main' set up to track 'origin/main'.
 
 and when execute the last part for the SECOND time, it outputs
 error: remote origin already exists.
 to solve the problem, change the scripts to:
-!git remote set-url origin https://<github-username>:<github-personal-token>@github.com/<github-username>/<project/repo-name>.git
+!git remote set-url origin https://<github-username>:<github-personal-token>@github.com/<github-username>/<project-name>.git
 !git push -u origin main
 it should output:
 branch 'main' set up to track 'origin/main'.
