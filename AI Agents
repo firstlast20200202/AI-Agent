@@ -85,5 +85,35 @@ Everything up-to-date
 PS: also need to create a github personal token to enable code pushing.
 
 Section 2: building a simple ChatBot
-OpenAI Agents SDK:
-https://openai.github.io/openai-agents-python/agents/
+OpenAI Agents SDK: https://openai.github.io/openai-agents-python/agents/
+install by executing $python -m pip install openai-agents
+
+Create a file called ChatBot and input contes as below:
+from dotenv import load_dotenv
+import os
+load_dotenv()
+
+from agents import Agent, Runner    //ModuleNotFoundError: No module named 'agents', if OpenAI Agents SDK package not installed
+
+agent = Agent(
+    name = "Police sketch Artist",
+    instructions = "You are a police sketch artist. You need to collect specific details about this individual being sketched")
+
+chat_history = []
+
+while True:
+    userInput = input ("Provide specific details about the individual: ")
+    if userInput.lower() in ("exit", "quit"):
+        print ("Goodbye!")
+        break
+    elif userInput.lower() == "history":
+        print ("\n--- Chat History ---")
+        for i, (u,b) in enumerate(chat_history):
+            print(f"{i+1}. You: {u}\n ChatBot: {b}")
+        print("-------------\n")
+        continue
+    result = await Runner.run(agent, userInput)
+    response = result.final_output
+    chat_history.append((userInput, response))
+    print("\nChatBot:", response)
+    print("To end chat, please type 'exit' or 'quit'. Type 'history' to view part conversations.\n")
